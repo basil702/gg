@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: linear-gradient(145deg, #fff5f5 0%, #ffe4e8 100%);
+    border-radius: 25px;
+    padding: 40px;
+    max-width: 600px;
+    box-shadow: 0 15px 40px rgba(255, 105, 135, 0.3);
+    text-align: center;
+    border: 3px solid #ffb6c1;
+}
+
+h1 {
+    color: #d63384;
+    font-size: 2.2em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(214, 51, 132, 0.2);
+}
+
+.cute-img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #ff69b4;
+    box-shadow: 0 8px 25px rgba(255, 105, 180, 0.4);
+    margin: 20px 0;
+    transition: transform 0.3s ease;
+}
+
+.cute-img:hover {
+    transform: scale(1.05);
+}
+
+.message {
+    color: #c71585;
+    font-size: 1.3em;
+    line-height: 1.6;
+    margin: 20px 0;
+    font-weight: 500;
+}
+
+.extra-messages {
+    margin: 25px 0;
+}
+
+.extra-messages p {
+    color: #db7093;
+    font-size: 1.1em;
+    margin: 12px 0;
+    padding: 10px 15px;
+    background: rgba(255, 182, 193, 0.3);
+    border-radius: 15px;
+    transition: background 0.3s ease;
+}
+
+.extra-messages p:hover {
+    background: rgba(255, 182, 193, 0.6);
+}
+
+.love-letter {
+    background: linear-gradient(145deg, #fff0f5 0%, #fff5f8 100%);
+    border-radius: 20px;
+    padding: 25px;
+    margin-top: 25px;
+    border: 2px solid #ffc0cb;
+    box-shadow: inset 0 2px 10px rgba(255, 182, 193, 0.3);
+}
+
+.love-letter h2 {
+    color: #d63384;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+.love-letter p {
+    color: #8b475d;
+    line-height: 1.8;
+    font-size: 1em;
+}
+
+.light-message {
+    color: #ff6b6b;
+    font-size: 1.4em;
+    font-weight: bold;
+    margin: 25px 0;
+    padding: 15px;
+    background: linear-gradient(90deg, #ffd700, #ffb347, #ff6b6b);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        filter: drop-shadow(0 0 5px rgba(255, 215, 0, 0.5));
+    }
+    to {
+        filter: drop-shadow(0 0 20px rgba(255, 107, 107, 0.8));
+    }
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.gallery-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 15px;
+    object-fit: cover;
+    border: 3px solid #ff69b4;
+    box-shadow: 0 5px 15px rgba(255, 105, 180, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.gallery-img:hover {
+    transform: scale(1.1);
+}
+
+.heart-messages {
+    margin: 25px 0;
+}
+
+.special-msg {
+    color: #e91e63;
+    font-size: 1.1em;
+    margin: 12px 0;
+    padding: 12px 18px;
+    background: linear-gradient(90deg, rgba(255,182,193,0.4), rgba(255,192,203,0.4));
+    border-radius: 20px;
+    border-left: 4px solid #ff1493;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    animation: fadeIn 0.5s ease forwards;
+    opacity: 0;
+}
+
+.special-msg:nth-child(1) { animation-delay: 0.1s; }
+.special-msg:nth-child(2) { animation-delay: 0.2s; }
+.special-msg:nth-child(3) { animation-delay: 0.3s; }
+.special-msg:nth-child(4) { animation-delay: 0.4s; }
+.special-msg:nth-child(5) { animation-delay: 0.5s; }
+.special-msg:nth-child(6) { animation-delay: 0.6s; }
+.special-msg:nth-child(7) { animation-delay: 0.7s; }
+
+.special-msg:hover {
+    background: linear-gradient(90deg, rgba(255,182,193,0.7), rgba(255,192,203,0.7));
+    transform: translateX(5px);
+    box-shadow: 0 4px 15px rgba(255, 20, 147, 0.3);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
